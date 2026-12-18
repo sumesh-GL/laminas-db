@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "88b5ad817e33cf59c2b1e52f078b2825",
+    "content-hash": "216f5aab0ad6885de430fddae89847b4",
     "packages": [
         {
             "name": "laminas/laminas-stdlib",
@@ -2588,5 +2588,5 @@
     "platform-overrides": {
         "php": "8.1.99"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

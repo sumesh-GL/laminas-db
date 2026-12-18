@@ -1,5 +1,5 @@
 {
-    "name": "laminas/laminas-db",
+    "name": "magento/magento-zf-db",
     "description": "Database abstraction layer, SQL abstraction, result set abstraction, and RowDataGateway and TableDataGateway implementations",
     "license": "BSD-3-Clause",
     "keywords": [
@@ -46,6 +46,9 @@
         "laminas/laminas-hydrator": "(^3.2 || ^4.3) Laminas\\Hydrator component for using HydratingResultSets",
         "laminas/laminas-servicemanager": "Laminas\\ServiceManager component"
     },
+    "provide": {
+        "laminas/laminas-db": "2.22.1"
+    },
     "autoload": {
         "psr-4": {
             "Laminas\\Db\\": "src/"
@@ -70,6 +73,7 @@
         "upload-coverage": "coveralls -v"
     },
     "conflict": {
-        "zendframework/zend-db": "*"
+        "zendframework/zend-db": "*",
+        "laminas/laminas-db": "*"
     }
 }
